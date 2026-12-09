@@ -8,10 +8,6 @@ public class Payment implements Serializable{
 	private String name;
 	private Double dailyInCome;
 	private int days;
-	
-//	public Payment () {
-//		
-//	}
 
 	public Payment(String name, Double dailyInCome, int days) {
 		super();

@@ -22,14 +22,6 @@ public class Worker implements Serializable{
 	private Double dailyIncome;
 	
 	
-//	public Worker(Long id, String name, Double dailyIncome) {
-//		super();
-//		this.id = id;
-//		this.name = name;
-//		this.dailyIncome = dailyIncome;
-//	}
-
-
 	public Long getId() {
 		return id;
 	}
