@@ -14,14 +14,8 @@ import com.estudo.hrpayroll.services.PaymentService;
 @RequestMapping(value = "/payments")
 public class PaymentResource {
 
-	/*
-	 * inject
-	 */
 	@Autowired
 	private PaymentService service;
-/*
- * criando a controler
- */
 	@GetMapping(value = "/{workerId}/days/{days}")
 	public ResponseEntity<Payment> getPayment(@PathVariable Long workerId, @PathVariable Integer days){
 		Payment payment = service.getPayment(workerId, days);
