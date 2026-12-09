@@ -6,18 +6,18 @@ public class Payment implements Serializable{
 	private static final long serialVersionUID = 1L;
 	
 	private String name;
-	private Double dailyInCome;
+	private Double dailyIncome;
 	private int days;
 
-	public Payment(String name, Double dailyInCome, int days) {
+	public Payment(String name, Double dailyIncome, int days) {
 		super();
 		this.name = name;
-		this.dailyInCome = dailyInCome;
+		this.dailyIncome = dailyIncome;
 		this.days = days;
 	}
 	
 	public double getTotal() {
-		return days * dailyInCome;
+		return days * dailyIncome;
 	}
 
 	public String getName() {
@@ -28,12 +28,12 @@ public class Payment implements Serializable{
 		this.name = name;
 	}
 
-	public Double getDailyInCome() {
-		return dailyInCome;
+	public Double getDailyIncome() {
+		return dailyIncome;
 	}
 
-	public void setDailyInCome(Double dailyInCome) {
-		this.dailyInCome = dailyInCome;
+	public void setDailyIncome(Double dailyIncome) {
+		this.dailyIncome = dailyIncome;
 	}
 
 	public int getDays() {
